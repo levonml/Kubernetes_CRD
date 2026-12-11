@@ -1,0 +1,15 @@
+{
+  "name": "dummysite-image",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "axios": "^1.22.0",
+    "express": "^5.3.0"
+  }
+}
